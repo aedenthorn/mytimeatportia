@@ -1,0 +1,10 @@
+﻿{
+  "Id": "RecoveryMachineTweaks",
+  "DisplayName": "Recovery Machine Tweaks",
+  "Author": "aedenthorn",
+  "Version": "0.1.0",
+  "AssemblyName": "RecoveryMachineTweaks.dll",
+  "EntryMethod": "RecoveryMachineTweaks.Main.Load",
+  "HomePage": "https://www.nexusmods.com/mytimeatportia/mods/",
+  "Repository": "https://raw.githubusercontent.com/aedenthorn/mytimeatportia/master/repository.json"
+}

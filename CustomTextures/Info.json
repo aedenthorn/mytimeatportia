@@ -1,0 +1,10 @@
+﻿{
+  "Id": "CustomTextures",
+  "DisplayName": "Custom Textures",
+  "Author": "aedenthorn",
+  "Version": "0.4.0",
+  "AssemblyName": "CustomTextures.dll",
+  "EntryMethod": "CustomTextures.Main.Load",
+  "HomePage": "https://www.nexusmods.com/mytimeatportia/mods/52",
+  "Repository": "https://raw.githubusercontent.com/aedenthorn/mytimeatportia/master/repository.json"
+}

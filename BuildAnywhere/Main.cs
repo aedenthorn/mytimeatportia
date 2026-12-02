@@ -1,4 +1,5 @@
-﻿using Harmony12;
+﻿using BehaviorDesigner.Runtime.Tasks;
+using Harmony12;
 using Pathea.HomeNs;
 using Pathea.HomeViewerNs;
 using Pathea.ModuleNs;
@@ -104,8 +105,13 @@ namespace BuildAnywhere
         {
             static bool Prefix(UnitViewer __instance, MatColorConfig[] ___configs, ref int __result)
             {
-                if (!enabled || Module<ScenarioModule>.Self.CurrentScenarioName != "Main")
+                if (!enabled || Module<ScenarioModule>.Self?.CurrentScenarioName != "Main")
                     return true;
+                if(__instance.unit == null)
+                {
+                    __result = 0;
+                    return false;
+                }
                 try
                 {
                     if (___configs == null)

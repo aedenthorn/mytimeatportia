@@ -24,11 +24,15 @@ namespace ItemSpawner
         private static float halfWidth = 100f;
         private static float shortWidth = 50f;
         private static string itemTemp;
+        private static string itemType;
+        private static int itemId;
         private static string numTemp = "1";
         private static string message = "";
         private static readonly bool isDebug = false;
-        private static List<string> items = new List<string>();
-        private static Dictionary<string, int> allItems = new Dictionary<string, int>();
+        private static List<int> items = new List<int>();
+        private static Dictionary<string, int> stringToInt = new Dictionary<string, int>();
+        private static Dictionary<int, string> intToString = new Dictionary<int, string>();
+        private static Dictionary<int, string> typeDict = new Dictionary<int, string>();
 
         public static void Dbgl(string str = "", bool pref = true)
         {
@@ -82,15 +86,19 @@ namespace ItemSpawner
                 message = SpawnItem(num);
             }
             GUILayout.EndHorizontal();
-            foreach (var s in items)
+            foreach (var i in items)
             {
                 GUILayout.BeginHorizontal();
                 GUILayout.Space(halfWidth);
-                if (GUILayout.Button(s, new GUILayoutOption[] { GUILayout.Width(standardWidth) }))
+                string str = intToString[i];
+                string t = typeDict[i];
+                if (GUILayout.Button($"{str} ({t})", new GUILayoutOption[] { GUILayout.Width(standardWidth) }))
                 {
-                    itemTemp = s;
+                    itemTemp = str;
+                    itemId = i;
+                    itemType = t;
                     items.Clear();
-                    items.Add(s);
+                    items.Add(i);
                     break;
                 }
                 GUILayout.EndHorizontal();
@@ -99,7 +107,7 @@ namespace ItemSpawner
 
         private static string SpawnItem(int num)
         {
-            if (!allItems.TryGetValue(itemTemp, out var id))
+            if (itemId == 0)
             {
                 return $"Item {itemTemp} not found.";
             }
@@ -111,15 +119,17 @@ namespace ItemSpawner
             {
                 return $"Can't spawn {num} items.";
             }
-            Module<Player>.Self.bag.AddItem(id, num, true, AddItemMode.Default);
-            return $"Spawned {num} {itemTemp}.";
+            Module<Player>.Self.bag.AddItem(itemId, num, true, AddItemMode.Default);
+            return $"Spawned {num} {itemTemp} ({itemType}).";
         }
 
         private static void RebuildList()
         {
+            if (!stringToInt.TryGetValue(itemTemp, out itemId))
+                itemId = 0;
             items.Clear();
             var lower = itemTemp.ToLower();
-            items.AddRange(allItems.Keys.Where(s => s.ToLower().Contains(lower)));
+            items.AddRange(intToString.Keys.Where(s => intToString[s].ToLower().Contains(lower)));
         }
         
         [HarmonyPatch(typeof(ItemDataMgr), "OnLoad")]
@@ -130,9 +140,13 @@ namespace ItemSpawner
 
                 foreach (var i in ___itemBaseList)
                 {
-                    allItems[TextMgr.GetStr(i.NameID, -1)] = i.ID;
+                    var name = TextMgr.GetStr(i.NameID, -1);
+                    stringToInt[name] = i.ID;
+                    intToString[i.ID] = name;
+                    var types = i.ItemType.Select(t => t.ToString()).ToArray();
+                    typeDict[i.ID] = string.Join(",", types);
                 }
-                Dbgl($"Loaded {allItems.Count} items");
+                Dbgl($"Loaded {stringToInt.Count} items");
             }
         }
     }

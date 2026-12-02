@@ -1,0 +1,10 @@
+﻿{
+  "Id": "ResearchManager",
+  "DisplayName": "ResearchManager",
+  "Author": "aedenthorn",
+  "Version": "0.2.0",
+  "AssemblyName": "ResearchManager.dll",
+  "EntryMethod": "ResearchManager.Main.Load",
+  "HomePage": "https://www.nexusmods.com/mytimeatportia/mods/",
+  "Repository": "https://raw.githubusercontent.com/aedenthorn/mytimeatportia/master/repository.json"
+}

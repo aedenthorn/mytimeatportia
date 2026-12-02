@@ -1,0 +1,10 @@
+﻿{
+  "Id": "DjangoMod",
+  "DisplayName": "Django Mod",
+  "Author": "aedenthorn",
+  "Version": "0.1.0",
+  "AssemblyName": "DjangoMod.dll",
+  "EntryMethod": "DjangoMod.Main.Load",
+  "HomePage": "https://www.nexusmods.com/mytimeatportia/mods/203",
+  "Repository": "https://raw.githubusercontent.com/aedenthorn/mytimeatportia/master/repository.json"
+}

@@ -1,0 +1,13 @@
+Chinese|今天想聊聊什么呢？我有几道菜可以跟你分享，看看你想听哪一道：\n菜式一：<color=#A1FF7F>{0}</color>\n菜式二：<color=#A1FF7F>{1}</color>\n菜式三：<color=#A1FF7F>{2}</color>
+English|What do you want to learn today? I have a few dishes to share with you, see which one you want to hear:\nDish 1: <color=#A1FF7F>{0}</color>\nDish 2: <color=#A1FF7F>{1}</color>\nDish 3: <color=#A1FF7F>{2}</color>
+French|Que veux-tu apprendre aujourd'hui ? J'ai quelques plats à partager avec toi. Choisis celui qui t'intéresse :\nPlat 1 : <color=#A1FF7F>{0}</color>\nPlat 2 : <color=#A1FF7F>{1}</color>\nPlat 3 : <color=#A1FF7F>{2}</color>
+German|Was möchtest du heute lernen? Ich möchte ein paar Gerichte mit dir teilen. Schau mal, zu welchem du etwas hören möchtest:\nGericht 1: <color=#A1FF7F>{0}</color>\nGericht 2: <color=#A1FF7F>{1}</color>\nGericht 3: <color=#A1FF7F>{2}</color>
+Italian|Cosa vuoi imparare oggi? Ho un paio di piatti da condividere con te, scegli quale vuoi ascoltare:\nPiatto 1: <color=#A1FF7F>{0}</color>\nPiatto 2: <color=#A1FF7F>{1}</color>\nPiatto 3: <color=#A1FF7F>{2}</color>
+Japanese|今日は何を教えてほしいんだ？ 教えてやれる料理がいくつかあるから選びなさい。\n1: <color=#A1FF7F>{0}</color> を使う料理\n2: <color=#A1FF7F>{1}</color> を使う料理\n3: <color=#A1FF7F>{2}</color> を使う料理
+Korean|오늘은 뭘 얘기 할까? 레시피 더 가르쳐주고 싶은데 뭐부터 들을래?\n레시피 1: <color=#A1FF7F>{0}</color> \n레시피 2: <color=#A1FF7F>{1}</color> \n레시피 3: <color=#A1FF7F>{2}</color>
+Portuguese|O que você quer aprender hoje? Eu tenho alguns pratos para compartilhar com você, veja qual deles você quer:\nDish 1: <color=#A1FF7F>{0}</color>\nDish 2: <color=#A1FF7F>{1}</color>\nDish 3: <color=#A1FF7F>{2}</color>
+Russian|Какие сегодня рецепты хочешь изучить? Возможно, тебя заинтересует: \nБлюдо 1 (<color=#A1FF7F>{0}</color>)\nБлюдо 2 (<color=#A1FF7F>{0}</color>)\nБлюдо 3 (<color=#A1FF7F>{0}</color>)
+Spanish|¿Qué quieres aprender hoy? Puedo compartir algunos platos contigo, elige el que quieras:\nPlato 1: <color=#A1FF7F>{0}</color>\nPlato 2: <color=#A1FF7F>{1}</color>\nPlato 3: <color=#A1FF7F>{2}</color>
+T_Chinese|今天想聊聊什麼呢？我有幾道菜可以跟你分享，看看你想聽哪一道：\n菜式一：<color=#A1FF7F>{0}</color>\n菜式二：<color=#A1FF7F>{1}</color>\n菜式三：<color=#A1FF7F>{2}</color>
+Turkish|Bugün ne öğrenmek istersin? Seninle paylaşmak için birkaç yemeğim var. Söyle bakalım hangisini istersin:\nYemek 1: <color=#A1FF7F>{0}</color>\nYemek 2: <color=#A1FF7F>{1}</color>\nYemek 3: <color=#A1FF7F>{2}</color>
+Vietnamese|Hôm nay bạn muốn học gì? Tôi có một vài món ăn để chia sẻ với bạn, xem món nào bạn muốn nghe:\nMón 1: <color=#A1FF7F>{0}</color>\nMón ăn 2: <color=#A1FF7F>{1}</color>\nMón 3: <color=#A1FF7F>{2}</color>

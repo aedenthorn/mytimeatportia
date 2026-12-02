@@ -16,7 +16,6 @@ namespace Teleport
     public static class Main
     {
         public static bool enabled;
-        private static bool isDebug = false;
 
         private static Vector3 nextMainPos;
         private static Settings settings;
@@ -24,7 +23,7 @@ namespace Teleport
 
         public static void Dbgl(string str = "", bool pref = true)
         {
-            if (isDebug)
+            if (settings.isDebug)
                 Debug.Log((pref ? "Teleport " : "") + str);
         }
 
@@ -325,12 +324,14 @@ namespace Teleport
             RaycastHit[] hits = new RaycastHit[4];
             ray.origin = pos + Vector3.up * 1000f;
             ray.direction = Vector3.down;
-            int num = Physics.RaycastNonAlloc(ray, hits, 2000f, 65792);
+            int num = Physics.RaycastNonAlloc(ray, hits, 2000f, 82176);
             for (int i = 0; i < num; i++)
             {
                 RaycastHit raycastHit = hits[i];
+                Dbgl($"Object: {raycastHit.transform.gameObject.name}; layer {raycastHit.transform.gameObject.layer}");
                 if (raycastHit.collider)
                 {
+                    Dbgl($"has collider");
                     return raycastHit.point;
                 }
             }

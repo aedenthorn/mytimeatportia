@@ -1,0 +1,10 @@
+﻿{
+  "Id": "CustomizePlayer",
+  "DisplayName": "Customize Player",
+  "Author": "aedenthorn",
+  "Version": "0.1.3",
+  "AssemblyName": "CustomizePlayer.dll",
+  "EntryMethod": "CustomizePlayer.Main.Load",
+  "HomePage": "https://www.nexusmods.com/mytimeatportia/mods/57",
+  "Repository": "https://raw.githubusercontent.com/aedenthorn/mytimeatportia/master/repository.json"
+}

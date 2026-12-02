@@ -5,6 +5,7 @@ namespace Teleport
     {
 	
 		public string ModifierKey = "left shift";
+		public bool isDebug = false;
 
 		public override void Save(UnityModManager.ModEntry modEntry)
         {

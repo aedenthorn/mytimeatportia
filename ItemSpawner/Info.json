@@ -2,7 +2,7 @@
   "Id": "ItemSpawner",
   "DisplayName": "ItemSpawner",
   "Author": "aedenthorn",
-  "Version": "0.1.0",
+  "Version": "0.2.0",
   "AssemblyName": "ItemSpawner.dll",
   "EntryMethod": "ItemSpawner.Main.Load",
   "HomePage": "https://www.nexusmods.com/mytimeatportia/mods/",
