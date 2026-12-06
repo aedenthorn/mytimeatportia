@@ -1,0 +1,10 @@
+﻿{
+  "Id": "ChangeClothes",
+  "DisplayName": "Change Clothes",
+  "Author": "aedenthorn",
+  "Version": "0.3.0",
+  "AssemblyName": "ChangeClothes.dll",
+  "EntryMethod": "ChangeClothes.Main.Load",
+  "HomePage": "https://www.nexusmods.com/mytimeatportia/mods/46",
+  "Repository": "https://raw.githubusercontent.com/aedenthorn/mytimeatportia/master/repository.json"
+}

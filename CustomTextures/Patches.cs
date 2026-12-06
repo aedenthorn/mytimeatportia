@@ -10,6 +10,7 @@ using Pathea.RiderNs;
 using System;
 using System.Collections.Generic;
 using UnityEngine;
+using static UnityEngine.UI.CanvasScaler;
 
 namespace CustomTextures
 {
@@ -47,6 +48,8 @@ namespace CustomTextures
                 }
                 if (customTextures.ContainsKey(___m_Actor.InstanceId))
                 {
+                    Dbgl($"1");
+
                     foreach (NpcAppearUnit unit in npcAppearUnits)
                     {
                         if (unit == null || unit.smrs == null)
@@ -61,6 +64,8 @@ namespace CustomTextures
                 }
                 else if (customTexturesExact.ContainsKey(___m_Actor.InstanceId))
                 {
+                    Dbgl($"2");
+
                     foreach (NpcAppearUnit unit in npcAppearUnits)
                     {
                         if (unit == null || unit.smrs == null)
@@ -79,6 +84,8 @@ namespace CustomTextures
                 }
                 else if (customTexturesPartial.ContainsKey(___m_Actor.InstanceId))
                 {
+                    Dbgl($"3");
+
                     int i = 1;
                     foreach (NpcAppearUnit unit in npcAppearUnits)
                     {

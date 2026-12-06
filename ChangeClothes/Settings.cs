@@ -3,16 +3,21 @@ namespace ChangeClothes
 {
     public class Settings : UnityModManager.ModSettings
     {
-        public int[] hairs = new int[]
+        public int[] npcHair = new int[]
         {
-            0,2,4,6,8,10,12,14
+            10,20,30,80,70,60,50,40
         };
-        public int[] clothes = new int[]
+        public int[] npcClothes = new int[]
         {
-            0,2,4,6,8,10,12,14
+            11,21,31,81,71,61,51,41
+        };
+        public int[] npcHeads = new int[]
+        {
+            14,26,33,83,73,63,53,43
         };
         public int playerClothes;
         public int playerHair;
+        public int playerHead;
         public float playerHeadOffset = 0f;
         public float playerHairOffset = 0f;
 
