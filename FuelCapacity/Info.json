@@ -1,0 +1,10 @@
+﻿{
+  "Id": "FuelCapacity",
+  "DisplayName": "Fuel Capacity",
+  "Author": "aedenthorn",
+  "Version": "0.1.0",
+  "AssemblyName": "FuelCapacity.dll",
+  "EntryMethod": "FuelCapacity.Main.Load",
+  "HomePage": "https://www.nexusmods.com/mytimeatportia/mods/205",
+  "Repository": "https://raw.githubusercontent.com/aedenthorn/mytimeatportia/master/repository.json"
+}

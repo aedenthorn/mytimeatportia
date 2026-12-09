@@ -189,6 +189,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RecoveryMachineTweaks", "Re
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GiftLimits", "GiftLimits\GiftLimits.csproj", "{80C95497-DEF6-A8F7-A836-CEAE4ADD2A85}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FuelCapacity", "FuelCapacity\FuelCapacity.csproj", "{3A55557F-D0BC-7E49-CFB6-2C08103C5FD0}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -551,6 +553,10 @@ Global
 		{80C95497-DEF6-A8F7-A836-CEAE4ADD2A85}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{80C95497-DEF6-A8F7-A836-CEAE4ADD2A85}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{80C95497-DEF6-A8F7-A836-CEAE4ADD2A85}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3A55557F-D0BC-7E49-CFB6-2C08103C5FD0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3A55557F-D0BC-7E49-CFB6-2C08103C5FD0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3A55557F-D0BC-7E49-CFB6-2C08103C5FD0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3A55557F-D0BC-7E49-CFB6-2C08103C5FD0}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
