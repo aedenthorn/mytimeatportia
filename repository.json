@@ -1,6 +1,6 @@
 {
-    "Releases":
-    [
+  "Releases":
+  [
 		{"Id": "AlwaysOpen", "Version": "0.1.0"},
 		{"Id": "AssembleFromInventory", "Version": "0.2.1"},
 		{"Id": "BuildAnywhere", "Version": "0.3.0"},
@@ -78,6 +78,6 @@
 		{"Id": "WeaponMod", "Version": "0.2.0"},
 		{"Id": "WorkshopEditAnywhere", "Version": "0.1.2"},
 		{"Id": "YourTime", "Version": "0.2.1"}
-    ]
+  ]
 }
 
